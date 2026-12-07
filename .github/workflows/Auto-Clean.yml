@@ -4,9 +4,9 @@
 name: Auto-Clean
 
 on:
-  #自动清理：
   schedule:
-    - cron: 16 16 * * *
+    - cron: '6 6 * * *'
+      timezone: "Asia/Shanghai"
   #手动清理
   workflow_dispatch:
 
